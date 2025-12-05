@@ -16,6 +16,8 @@
 
 #pragma once
 
+#define DEBOUNCE 6
+
 /* Increase I2C speed to 1000 KHz */
 #define I2C1_TIMINGR_PRESC 0U
 #define I2C1_TIMINGR_SCLDEL 3U
